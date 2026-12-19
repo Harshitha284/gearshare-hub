@@ -1,17 +1,24 @@
-# gearshare_hub
+﻿# GearShare (v0.1 Interactive Prototype)
 
-A new Flutter project.
+Hyperlocal peer-to-peer rental and resale marketplace for Bengaluru, built with **Flutter**.
 
-## Getting Started
+- **Live Web Demo:** https://gearshare-demo.harshithasuresh284.workers.dev
+- **Repository:** https://github.com/Harshitha284/gearshare-hub
 
-This project is a starting point for a Flutter application.
+## Current Status
+This is a **v0.1 clickable prototype** designed to validate UX, trust rules, and unit economics before wiring up the production backend. All listings, authentication, and payment steps are currently mocked client-side in lib/data/seed_data.dart.
 
-A few resources to get you started if this is your first Flutter project:
+## Key Features Implemented
+- **Bengaluru Categories & Area Filters:** Includes Bharatanatyam temple jewelry, cameras, camping gear, furniture, and empty-area fallbacks (e.g., Brookefield).
+- **Sell Only Policy for Laptops & PCs:** Listings under Laptops & PCs lock to outright sale (FOR SALE) to avoid rental data-privacy risks.
+- **Owner-Set Pricing & Fee Split:** Live reasonableness warnings on user-entered prices, ₹12 platform fee split, and ₹0 upfront UPI Mandate deposit flow.
+- **Trust & Play Store Readiness:** Gated residential address unlock, 4-photo handover checklist, legal policy screens, account deletion flow, and a Preview Mode toggle for sample listings.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Planned Next Steps
+1. **Backend & Security:** Connect Supabase (Auth, Postgres, Storage) with Row-Level Security (RLS) and server-side price/fee validation.
+2. **Payments:** Integrate Razorpay UPI Mandate and server-side webhook verification.
+3. **Android Release:** Generate and test the Play Store .aab bundle.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Note on Repo Structure
+- Active app: Flutter (lib/, web/, ndroid/, ios/, pubspec.yaml).
+- Archived prototype: Older React/Vite files are moved to rchive/legacy-vite/.
